@@ -1,0 +1,4 @@
+# xrandr-gui requirements
+# No external packages required - uses only Python standard library
+# Python 3.6+ required
+# tkinter (usually included with Python)
