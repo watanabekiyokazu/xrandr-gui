@@ -1,5 +1,7 @@
 # xrandr GUI
 
+![Screenshot](https://github.com/watanabekiyokazu/xrandr-gui/blob/72b1591051fdd6b0e4bd697b51007037bc0c61ad/images/Screenshot.png)
+
 xrandrコマンドのグラフィカルフロントエンドアプリケーションです。ディスプレイの明るさや色温度を簡単に調整でき、設定をプロファイルとして保存・読み込みできます。
 
 ## 機能
